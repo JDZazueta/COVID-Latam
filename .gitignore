@@ -1,0 +1,14 @@
+# Archivo de datos
+*.xlsx
+*.xls
+*.csv
+*.tab
+*.RData
+*.doc
+*.docx
+*.docx
+*.DS_Store
+
+Data/
+
+Data/
